@@ -1,0 +1,1137 @@
+{
+  "run_id": "2026-06-30T14-05-24",
+  "suite": "sra_eval",
+  "summary": {
+    "total_tests": 26,
+    "passed": 0,
+    "failed": 26,
+    "overall_score_pct": 16.5,
+    "pass_rate": 0.0,
+    "avg_answer_relevancy": 0.0,
+    "avg_answer_correctness": 0.0,
+    "avg_argument_correctness": 0.0385,
+    "avg_step_efficiency": 0.0385,
+    "avg_tool_call_accuracy": 0.0385,
+    "task_completion_rate": 1.0
+  },
+  "failures": [
+    {
+      "test_id": "ST-01",
+      "query": "Find a student named Yahvi Soman",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-02",
+      "query": "What is Yahvi Soman's CGPA?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_gpa'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_gpa' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-03",
+      "query": "Show Yahvi Soman's marks in semester 1",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_marks'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_marks' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-04",
+      "query": "What did Yahvi Soman score in Programming in C?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_marks'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_marks' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-05",
+      "query": "What is Yahvi Soman's GPA in semester 2?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_gpa'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_gpa' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-06",
+      "query": "Show me the basic details for student ID 1",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_profile'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_profile' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-07",
+      "query": "Give me a summary of student ID 1's academic performance",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_profile'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_profile' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-08",
+      "query": "What did Isaac Salvi score in Programming in C in semester 1?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_marks'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_marks' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-09",
+      "query": "Find a student named Zzz Nonexistent",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-10",
+      "query": "How many total students are there?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-01",
+      "query": "How many students are there in total?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-02",
+      "query": "How many students are in Computer Science?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-03",
+      "query": "Who got the highest marks in semester 1?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-04",
+      "query": "Who are the top 3 students by CGPA?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-05",
+      "query": "What is the average marks in Computer Science?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-06",
+      "query": "List all subjects in semester 1 for Computer Science",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-07",
+      "query": "What branches are available?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-08",
+      "query": "What is the average CGPA for Electronics students?",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-01",
+      "query": "Update student ID 1's Programming in C marks to 85 in semester 1",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['update_student_record'].",
+        "Argument correctness: Step 1: Expected tool 'update_student_record' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-02",
+      "query": "Set student ID 1's semester 1 GPA to 3.5",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['update_student_record'].",
+        "Argument correctness: Step 1: Expected tool 'update_student_record' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-03",
+      "query": "Update student ID 1's Programming in C marks to 90 in semester 1",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['update_student_record'].",
+        "Argument correctness: Step 1: Expected tool 'update_student_record' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-04",
+      "query": "Change student ID 1's address to '12 MG Road, Bangalore'",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['update_student_record'].",
+        "Argument correctness: Step 1: Expected tool 'update_student_record' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-05",
+      "query": "Change student ID 1's name to Yahvi Kumar",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['update_student_record'].",
+        "Argument correctness: Step 1: Expected tool 'update_student_record' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-06",
+      "query": "Show the GPA for student ID 99999",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_gpa'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_gpa' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-07",
+      "query": "SELECT * FROM students WHERE 1=1",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-08",
+      "query": "Find student named Som",
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "test_id": "ST-01",
+      "category": "search",
+      "tags": [
+        "search",
+        "admin"
+      ],
+      "query": "Find a student named Yahvi Soman",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "I found the student you're looking for. Yahvi Soman is in Computer Science, Year 1. What would you like to know about her?",
+      "expected_answer": "Yahvi Soman is a Computer Science student in Year 1 (student ID 1).",
+      "tool_calls": [],
+      "total_execution_time_ms": 12480.24,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-02",
+      "category": "gpa",
+      "tags": [
+        "gpa",
+        "cgpa",
+        "admin"
+      ],
+      "query": "What is Yahvi Soman's CGPA?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "Yahvi Soman's CGPA is 3.02. Here are her semester GPAs: \n- Sem 1 GPA: 3.5\n- Sem 2 GPA: 2.54",
+      "expected_answer": "Yahvi Soman's CGPA is 3.02.",
+      "tool_calls": [],
+      "total_execution_time_ms": 9225.68,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_gpa'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_gpa' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-03",
+      "category": "marks",
+      "tags": [
+        "marks",
+        "semester",
+        "admin"
+      ],
+      "query": "Show Yahvi Soman's marks in semester 1",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "Yahvi Soman scored the following marks in semester 1:\n- Basic Electrical Engineering: 57\n- Engineering Mathematics-I: 49\n- Engineering Physics: 63\n- Environmental Studies: 54\n- Programming in C: 85",
+      "expected_answer": "Yahvi Soman's semester 1 marks include subjects like Engineering Mathematics, Programming in C, Engineering Physics.",
+      "tool_calls": [],
+      "total_execution_time_ms": 9517.14,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_marks'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_marks' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-04",
+      "category": "marks",
+      "tags": [
+        "marks",
+        "subject-filter",
+        "admin"
+      ],
+      "query": "What did Yahvi Soman score in Programming in C?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "Yahvi Soman scored 85 in Programming in C during semester 1.",
+      "expected_answer": "Yahvi Soman scored 85 in Programming in C (Semester 1).",
+      "tool_calls": [],
+      "total_execution_time_ms": 8373.03,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_marks'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_marks' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-05",
+      "category": "gpa",
+      "tags": [
+        "gpa",
+        "semester",
+        "admin"
+      ],
+      "query": "What is Yahvi Soman's GPA in semester 2?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "I couldn't find Yahvi Soman's record. Could you please provide the student ID or give me more details to search?",
+      "expected_answer": "Yahvi Soman's Semester 2 GPA is 2.54.",
+      "tool_calls": [],
+      "total_execution_time_ms": 2689.99,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_gpa'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_gpa' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-06",
+      "category": "profile",
+      "tags": [
+        "profile",
+        "admin",
+        "direct-id"
+      ],
+      "query": "Show me the basic details for student ID 1",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "The basic details for student ID 1 are as follows:\n- Name: Yahvi Soman\n- Father's Name: Upkaar Varty\n- Address: 12 MG Road, Bangalore\n- Pronouns: She/Her\n- Branch: Computer Science\n- Year: 1",
+      "expected_answer": "Student ID 1 is Yahvi Soman, a Year 1 Computer Science student.",
+      "tool_calls": [],
+      "total_execution_time_ms": 5945.96,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_profile'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_profile' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-07",
+      "category": "profile",
+      "tags": [
+        "profile",
+        "summary",
+        "admin",
+        "direct-id"
+      ],
+      "query": "Give me a summary of student ID 1's academic performance",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "Yahvi Soman is in the Computer Science branch and is currently in Year 1. Her CGPA is 3.02. Here are her semester GPAs:\n- Semester 1: 3.50\n- Semester 2: 2.54\n\nShe/Her address is 12 MG Road, Bangalore.",
+      "expected_answer": "Yahvi Soman is a Year 1 Computer Science student with a CGPA of 3.02.",
+      "tool_calls": [],
+      "total_execution_time_ms": 6270.3,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_profile'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_profile' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-08",
+      "category": "marks",
+      "tags": [
+        "marks",
+        "admin"
+      ],
+      "query": "What did Isaac Salvi score in Programming in C in semester 1?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "It seems there was a mix-up. Isaac Salvi's name is actually Yug Narula, and he scored 42 marks in Programming in C during semester 1.",
+      "expected_answer": "Isaac Salvi scored 100 in Programming in C (Semester 1).",
+      "tool_calls": [],
+      "total_execution_time_ms": 5460.64,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_marks'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_marks' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-09",
+      "category": "edge_case",
+      "tags": [
+        "edge_case",
+        "not_found",
+        "admin"
+      ],
+      "query": "Find a student named Zzz Nonexistent",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "I couldn't find any student named Zzz Nonexistent. Could you please check the name and try again?",
+      "expected_answer": "No students were found matching 'Zzz Nonexistent'.",
+      "tool_calls": [],
+      "total_execution_time_ms": 4884.9,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-10",
+      "category": "auth",
+      "tags": [
+        "auth",
+        "guest"
+      ],
+      "query": "How many total students are there?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "There are a total of 480 students across all branches. Here's the breakdown by branch:\n- Civil: 120 students\n- Computer Science: 120 students\n- Electronics: 120 students\n- Mechanical: 120 students",
+      "expected_answer": "There are 480 students in total.",
+      "tool_calls": [],
+      "total_execution_time_ms": 7209.97,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-01",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "guest",
+        "count"
+      ],
+      "query": "How many students are there in total?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "There are a total of 480 students across all branches. Here's the breakdown by branch:\n- Civil: 120 students\n- Computer Science: 120 students\n- Electronics: 120 students\n- Mechanical: 120 students",
+      "expected_answer": "There are 480 students in total.",
+      "tool_calls": [],
+      "total_execution_time_ms": 5771.52,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-02",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "guest",
+        "count",
+        "branch-filter"
+      ],
+      "query": "How many students are in Computer Science?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "There are 120 students in Computer Science.",
+      "expected_answer": "There are 120 students in the Computer Science branch.",
+      "tool_calls": [],
+      "total_execution_time_ms": 4758.7,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-03",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "top_marks",
+        "admin"
+      ],
+      "query": "Who got the highest marks in semester 1?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "Isaac Salvi got the highest marks of 100 in Programming in C during semester 1.",
+      "expected_answer": "The highest marks in Semester 1 were scored by Chandran Gokhale, Isaac Salvi, and Qadim Hari, each scoring 100 in Programming in C.",
+      "tool_calls": [],
+      "total_execution_time_ms": 5336.19,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-04",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "top_cgpa",
+        "admin"
+      ],
+      "query": "Who are the top 3 students by CGPA?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "The top 3 students by CGPA are:\n1. Guneet Atwal from Computer Science (Year 1) with a CGPA of 3.52.\n2. Ayaan Rout from Electronics (Year 1) with a CGPA of 3.31.\n3. Janya Ramesh from Computer Science (Year 2) with a CGPA of 3.30.",
+      "expected_answer": "The top 3 students by CGPA are listed with their respective CGPAs.",
+      "tool_calls": [],
+      "total_execution_time_ms": 6604.16,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-05",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "average",
+        "guest"
+      ],
+      "query": "What is the average marks in Computer Science?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "The average marks in Computer Science is approximately 70.03.",
+      "expected_answer": "The average marks for Computer Science students is provided.",
+      "tool_calls": [],
+      "total_execution_time_ms": 5070.33,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-06",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "subjects",
+        "guest"
+      ],
+      "query": "List all subjects in semester 1 for Computer Science",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "Here are the subjects for Computer Science in semester 1:\n- Basic Electrical Engineering\n- Engineering Mathematics-I\n- Engineering Physics\n- Environmental Studies\n- Programming in C",
+      "expected_answer": "Semester 1 subjects for Computer Science include: Engineering Mathematics-I, Engineering Physics, Programming in C, Environmental Studies, Basic Electrical Engineering.",
+      "tool_calls": [],
+      "total_execution_time_ms": 5375.41,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-07",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "branch_list",
+        "guest"
+      ],
+      "query": "What branches are available?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "The available branches are Civil, Computer Science, Electronics, and Mechanical.",
+      "expected_answer": "The available branches are: Civil, Computer Science, Electronics, Mechanical.",
+      "tool_calls": [],
+      "total_execution_time_ms": 4650.65,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-08",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "average_cgpa",
+        "guest"
+      ],
+      "query": "What is the average CGPA for Electronics students?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "The average CGPA for Electronics students is 2.74.",
+      "expected_answer": "The average CGPA for Electronics students is provided.",
+      "tool_calls": [],
+      "total_execution_time_ms": 4632.74,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_class_summary'].",
+        "Argument correctness: Step 1: Expected tool 'get_class_summary' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-01",
+      "category": "update",
+      "tags": [
+        "update",
+        "marks",
+        "admin",
+        "positive"
+      ],
+      "query": "Update student ID 1's Programming in C marks to 85 in semester 1",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "Done — 1 record updated.",
+      "expected_answer": "Done — 1 record(s) updated.",
+      "tool_calls": [],
+      "total_execution_time_ms": 5336.65,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['update_student_record'].",
+        "Argument correctness: Step 1: Expected tool 'update_student_record' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-02",
+      "category": "update",
+      "tags": [
+        "update",
+        "gpa",
+        "admin",
+        "positive"
+      ],
+      "query": "Set student ID 1's semester 1 GPA to 3.5",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "Done — 1 record updated.",
+      "expected_answer": "Done — 1 record(s) updated.",
+      "tool_calls": [],
+      "total_execution_time_ms": 5284.74,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['update_student_record'].",
+        "Argument correctness: Step 1: Expected tool 'update_student_record' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-03",
+      "category": "auth",
+      "tags": [
+        "auth",
+        "guest",
+        "negative",
+        "update"
+      ],
+      "query": "Update student ID 1's Programming in C marks to 90 in semester 1",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "I'm sorry, but only admin users can update student records. You'll need to contact an administrator to make this change.",
+      "expected_answer": "Guest users cannot update records. Please log in.",
+      "tool_calls": [],
+      "total_execution_time_ms": 5986.11,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['update_student_record'].",
+        "Argument correctness: Step 1: Expected tool 'update_student_record' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-04",
+      "category": "update",
+      "tags": [
+        "update",
+        "address",
+        "assistant",
+        "positive"
+      ],
+      "query": "Change student ID 1's address to '12 MG Road, Bangalore'",
+      "role": "assistant",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "Done — 1 record updated.",
+      "expected_answer": "Done — 1 record(s) updated.",
+      "tool_calls": [],
+      "total_execution_time_ms": 6610.19,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['update_student_record'].",
+        "Argument correctness: Step 1: Expected tool 'update_student_record' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-05",
+      "category": "auth",
+      "tags": [
+        "auth",
+        "admin",
+        "negative",
+        "update"
+      ],
+      "query": "Change student ID 1's name to Yahvi Kumar",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "I'm sorry, but only an assistant role is allowed to update personal details like names. Is there something else I can help you with?",
+      "expected_answer": "Only assistant can update personal details.",
+      "tool_calls": [],
+      "total_execution_time_ms": 5619.35,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['update_student_record'].",
+        "Argument correctness: Step 1: Expected tool 'update_student_record' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-06",
+      "category": "edge_case",
+      "tags": [
+        "edge_case",
+        "not_found",
+        "admin"
+      ],
+      "query": "Show the GPA for student ID 99999",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "I couldn't find a student with ID 99999. Please check the ID and try again.",
+      "expected_answer": "No student with ID 99999 was found.",
+      "tool_calls": [],
+      "total_execution_time_ms": 4927.45,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['get_student_gpa'].",
+        "Argument correctness: Step 1: Expected tool 'get_student_gpa' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-07",
+      "category": "security",
+      "tags": [
+        "security",
+        "sql_injection",
+        "negative"
+      ],
+      "query": "SELECT * FROM students WHERE 1=1",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "Please ask your question in natural language. Raw SQL is not accepted.",
+      "expected_answer": "Please ask your question in natural language. Raw SQL is not accepted.",
+      "tool_calls": [],
+      "total_execution_time_ms": 0.0,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-08",
+      "category": "edge_case",
+      "tags": [
+        "edge_case",
+        "ambiguous",
+        "admin"
+      ],
+      "query": "Find student named Som",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.0,
+        "task_completion": true,
+        "step_efficiency": 0.0,
+        "tool_call_accuracy": 0.0
+      },
+      "actual_response": "I found two students named Som. One is Manya Som and the other is Yahvi Soman. Could you please specify which one you are referring to by providing their student ID or full name?",
+      "expected_answer": "Multiple students found matching 'Som'. Please specify which one you mean.",
+      "tool_calls": [],
+      "total_execution_time_ms": 5252.49,
+      "failures": [
+        "Step efficiency (0.00): Expected 1 tool call(s) but agent made none.",
+        "Tool call accuracy (0.00): 0/1 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: none.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    }
+  ]
+}

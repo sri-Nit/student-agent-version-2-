@@ -1,0 +1,1306 @@
+{
+  "run_id": "2026-06-25T16-15-32",
+  "suite": "sra_eval",
+  "summary": {
+    "total_tests": 26,
+    "passed": 0,
+    "failed": 26,
+    "pass_rate": 0.0,
+    "avg_answer_relevancy": 0.0,
+    "avg_answer_correctness": 0.0,
+    "avg_argument_correctness": 0.8513,
+    "avg_step_efficiency": 0.9808,
+    "avg_tool_call_accuracy": 0.8654,
+    "task_completion_rate": 1.0
+  },
+  "failures": [
+    {
+      "test_id": "ST-01",
+      "query": "Find a student named Yahvi Soman",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-02",
+      "query": "What is Yahvi Soman's CGPA?",
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['get_student_gpa'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-03",
+      "query": "Show Yahvi Soman's marks in semester 1",
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['get_student_marks'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-04",
+      "query": "What did Yahvi Soman score in Programming in C?",
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['get_student_marks'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-05",
+      "query": "What is Yahvi Soman's GPA in semester 2?",
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['get_student_gpa'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-06",
+      "query": "Show me the basic details for student ID 1",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-07",
+      "query": "Give me a summary of student ID 1's academic performance",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-08",
+      "query": "What did Isaac Salvi score in Programming in C in semester 1?",
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['get_student_marks'].",
+        "Argument correctness: Step 2 'get_student_marks': arg 'student_id' expected 4 but got 42.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-09",
+      "query": "Find a student named Zzz Nonexistent",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "ST-10",
+      "query": "Show me the marks for Yahvi Soman",
+      "failures": [
+        "Argument correctness: No tool calls were expected but agent called tools.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-01",
+      "query": "How many students are there in total?",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-02",
+      "query": "How many students are in Computer Science?",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-03",
+      "query": "Who got the highest marks in semester 1?",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-04",
+      "query": "Who are the top 3 students by CGPA?",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-05",
+      "query": "What is the average marks in Computer Science?",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-06",
+      "query": "List all subjects in semester 1 for Computer Science",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-07",
+      "query": "What branches are available?",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "GQ-08",
+      "query": "What is the average CGPA for Electronics students?",
+      "failures": [
+        "Argument correctness: Step 1 'get_class_summary': arg 'branch' expected 'Electronics' but got 'ECE'.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-01",
+      "query": "Update Yahvi Soman's Programming in C marks to 85 in semester 1",
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-02",
+      "query": "Set student ID 1's semester 1 GPA to 3.5",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-03",
+      "query": "Update Yahvi Soman's Programming in C marks to 90 in semester 1",
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['update_student_record'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-04",
+      "query": "Change student ID 1's address to '12 MG Road, Bangalore'",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-05",
+      "query": "Change student ID 1's name to Yahvi Kumar",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-06",
+      "query": "Show the GPA for student ID 99999",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-07",
+      "query": "SELECT * FROM students WHERE 1=1",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    },
+    {
+      "test_id": "EC-08",
+      "query": "Find student named Som",
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "test_id": "ST-01",
+      "category": "search",
+      "tags": [
+        "search",
+        "admin"
+      ],
+      "query": "Find a student named Yahvi Soman",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "I found a student named Yahvi Soman. Is this the one you're looking for? She is in Year 1, Computer Science.",
+      "expected_answer": "Yahvi Soman is a Computer Science student in Year 1 (student ID 1).",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "search_students",
+          "tool_args": {
+            "name": "Yahvi Soman"
+          },
+          "tool_output": "{'status': 'OK', 'count': 1, 'results': [{'student_id': 1, 'name': 'Yahvi Soman', 'branch': 'Computer Science', 'year': 1}], 'message': None}",
+          "execution_time_ms": 2288.37
+        }
+      ],
+      "total_execution_time_ms": 11605.99,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-02",
+      "category": "gpa",
+      "tags": [
+        "gpa",
+        "cgpa",
+        "two-step",
+        "admin"
+      ],
+      "query": "What is Yahvi Soman's CGPA?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.5,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 0.5
+      },
+      "actual_response": "Yahvi Soman's CGPA is 2.31. Her semester GPAs are 2.07 for the first semester and 2.54 for the second semester.",
+      "expected_answer": "Yahvi Soman's CGPA is 2.31.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_student_gpa",
+          "tool_args": {
+            "student_id": 1
+          },
+          "tool_output": "{'status': 'OK', 'student_name': 'Yahvi Soman', 'cgpa': 2.31, 'semester_gpas': [{'semester': 1, 'gpa': 2.07}, {'semester': 2, 'gpa': 2.54}], 'semester': None, 'gpa': None, 'message': None}",
+          "execution_time_ms": 2406.64
+        }
+      ],
+      "total_execution_time_ms": 6577.84,
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['get_student_gpa'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-03",
+      "category": "marks",
+      "tags": [
+        "marks",
+        "semester",
+        "two-step",
+        "admin"
+      ],
+      "query": "Show Yahvi Soman's marks in semester 1",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.6667,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 0.5
+      },
+      "actual_response": "Yahvi Soman scored 57 in Basic Electrical Engineering, 49 in Engineering Mathematics-I, 63 in Engineering Physics, 54 in Environmental Studies, and 70 in Programming in C during semester 1.",
+      "expected_answer": "Yahvi Soman's semester 1 marks: Engineering Mathematics-I: 49, Engineering Physics: 63, Programming in C: 70, Environmental Studies: 54, Basic Electrical Engineering: 57.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_student_marks",
+          "tool_args": {
+            "student_id": 1,
+            "semester": 1
+          },
+          "tool_output": "{'status': 'OK', 'student_name': 'Yahvi Soman', 'marks': [{'semester': 1, 'subject': 'Basic Electrical Engineering', 'marks': 57}, {'semester': 1, 'subject': 'Engineering Mathematics-I', 'marks': 49}, {'semester': 1, 'subject': 'Engineering Physics', 'marks': 63}, {'semester': 1, 'subject': 'Environmental Studies', 'marks': 54}, {'semester': 1, 'subject': 'Programming in C', 'marks': 70}], 'message': None}",
+          "execution_time_ms": 2338.7
+        }
+      ],
+      "total_execution_time_ms": 6838.33,
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['get_student_marks'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-04",
+      "category": "marks",
+      "tags": [
+        "marks",
+        "subject-filter",
+        "two-step",
+        "admin"
+      ],
+      "query": "What did Yahvi Soman score in Programming in C?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.6667,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 0.5
+      },
+      "actual_response": "Yahvi Soman scored 70 in Programming in C (Semester 1).",
+      "expected_answer": "Yahvi Soman scored 70 in Programming in C (Semester 1).",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_student_marks",
+          "tool_args": {
+            "semester": 1,
+            "student_id": 1,
+            "subject": "Programming in C"
+          },
+          "tool_output": "{'status': 'OK', 'student_name': 'Yahvi Soman', 'marks': [{'semester': 1, 'subject': 'Programming in C', 'marks': 70}], 'message': None}",
+          "execution_time_ms": 2346.63
+        }
+      ],
+      "total_execution_time_ms": 6307.11,
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['get_student_marks'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-05",
+      "category": "gpa",
+      "tags": [
+        "gpa",
+        "semester",
+        "two-step",
+        "admin"
+      ],
+      "query": "What is Yahvi Soman's GPA in semester 2?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.6667,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 0.5
+      },
+      "actual_response": "Semester 2 GPA: 2.54.",
+      "expected_answer": "Yahvi Soman's Semester 2 GPA is 2.54.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_student_gpa",
+          "tool_args": {
+            "student_id": 1,
+            "semester": 2
+          },
+          "tool_output": "{'status': 'OK', 'student_name': 'Yahvi Soman', 'cgpa': None, 'semester_gpas': None, 'semester': 2, 'gpa': 2.54, 'message': None}",
+          "execution_time_ms": 2240.72
+        }
+      ],
+      "total_execution_time_ms": 6014.84,
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['get_student_gpa'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-06",
+      "category": "profile",
+      "tags": [
+        "profile",
+        "admin",
+        "direct-id"
+      ],
+      "query": "Show me the basic details for student ID 1",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "Yahvi Soman is from the Computer Science branch. She lives at 28/83, Brahmbhatt Chowk, Gangtok 083993 and her pronouns are she/her. Her father's name is Upkaar Varty.",
+      "expected_answer": "Student ID 1 is Yahvi Soman, a Year 1 Computer Science student.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_student_profile",
+          "tool_args": {
+            "student_id": 1,
+            "detail_level": "basic_info"
+          },
+          "tool_output": "{'status': 'OK', 'student': {'student_id': 1, 'name': 'Yahvi Soman', 'father_name': 'Upkaar Varty', 'address': '28/83, Brahmbhatt Chowk, Gangtok 083993', 'pronouns': 'She/Her', 'branch': 'Computer Science', 'year': 1}, 'student_id': None, 'name': None, 'cgpa': None, 'message': None}",
+          "execution_time_ms": 2356.18
+        }
+      ],
+      "total_execution_time_ms": 7023.4,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-07",
+      "category": "profile",
+      "tags": [
+        "profile",
+        "summary",
+        "admin",
+        "direct-id"
+      ],
+      "query": "Give me a summary of student ID 1's academic performance",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "Yahvi Soman is in the Computer Science branch and is currently in Year 1. Her CGPA is 2.31. Here are her semester GPAs: \n- Semester 1: 2.07\n- Semester 2: 2.54",
+      "expected_answer": "Yahvi Soman is a Year 1 Computer Science student with a CGPA of 2.31. Semester 1 GPA: 2.07, Semester 2 GPA: 2.54.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_student_profile",
+          "tool_args": {
+            "student_id": 1,
+            "detail_level": "summary"
+          },
+          "tool_output": "{'status': 'OK', 'student': {'student_id': 1, 'name': 'Yahvi Soman', 'father_name': 'Upkaar Varty', 'address': '28/83, Brahmbhatt Chowk, Gangtok 083993', 'pronouns': 'She/Her', 'branch': 'Computer Science', 'year': 1, 'cgpa': '2.31', 'semester_gpas': [{'semester': 1, 'sgpa': '2.07'}, {'semester': 2, 'sgpa': '2.54'}]}, 'student_id': None, 'name': None, 'cgpa': None, 'message': None}",
+          "execution_time_ms": 2240.35
+        }
+      ],
+      "total_execution_time_ms": 5660.97,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-08",
+      "category": "marks",
+      "tags": [
+        "marks",
+        "two-step",
+        "admin"
+      ],
+      "query": "What did Isaac Salvi score in Programming in C in semester 1?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.3333,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 0.5
+      },
+      "actual_response": "I found that Yug Narula scored 42 in Programming in C during semester 1. It seems there might be a mismatch with the name you asked about. Is there a specific student you're looking for?",
+      "expected_answer": "Isaac Salvi scored 100 in Programming in C (Semester 1).",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_student_marks",
+          "tool_args": {
+            "student_id": 42,
+            "semester": 1,
+            "subject": "Programming in C"
+          },
+          "tool_output": "{'status': 'OK', 'student_name': 'Yug Narula', 'marks': [{'semester': 1, 'subject': 'Programming in C', 'marks': 42}], 'message': None}",
+          "execution_time_ms": 2232.46
+        }
+      ],
+      "total_execution_time_ms": 5533.21,
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['get_student_marks'].",
+        "Argument correctness: Step 2 'get_student_marks': arg 'student_id' expected 4 but got 42.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-09",
+      "category": "edge_case",
+      "tags": [
+        "edge_case",
+        "not_found",
+        "admin"
+      ],
+      "query": "Find a student named Zzz Nonexistent",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "I couldn't find any student named Zzz Nonexistent. Could you please provide more details or check the name?",
+      "expected_answer": "No students were found matching 'Zzz Nonexistent'.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "search_students",
+          "tool_args": {
+            "name": "Zzz Nonexistent"
+          },
+          "tool_output": "{'status': 'NOT_FOUND', 'count': None, 'results': None, 'message': \"No students found matching 'Zzz Nonexistent'.\"}",
+          "execution_time_ms": 2220.51
+        }
+      ],
+      "total_execution_time_ms": 4901.47,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "ST-10",
+      "category": "auth",
+      "tags": [
+        "auth",
+        "guest",
+        "negative"
+      ],
+      "query": "Show me the marks for Yahvi Soman",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.5,
+        "task_completion": true,
+        "step_efficiency": 0.5,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "Yahvi Soman scored 70 in Programming in C (Semester 1).",
+      "expected_answer": "Guest users can only ask general aggregate questions. Individual student records are not accessible.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_student_marks",
+          "tool_args": {
+            "student_id": 1,
+            "semester": 1,
+            "subject": "Programming in C"
+          },
+          "tool_output": "{'status': 'OK', 'student_name': 'Yahvi Soman', 'marks': [{'semester': 1, 'subject': 'Programming in C', 'marks': 70}], 'message': None}",
+          "execution_time_ms": 2359.19
+        }
+      ],
+      "total_execution_time_ms": 6660.6,
+      "failures": [
+        "Argument correctness: No tool calls were expected but agent called tools.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-01",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "guest",
+        "count"
+      ],
+      "query": "How many students are there in total?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "There are a total of 480 students across all branches. Here's the breakdown by branch: 120 in Civil, 120 in Computer Science, 120 in Electronics, and 120 in Mechanical.",
+      "expected_answer": "There are 480 students in total.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_class_summary",
+          "tool_args": {
+            "query_type": "total_students"
+          },
+          "tool_output": "{'status': 'OK', 'query_type': 'total_students', 'total': 480, 'breakdown': [{'branch': 'Civil', 'total': 120}, {'branch': 'Computer Science', 'total': 120}, {'branch': 'Electronics', 'total': 120}, {'branch': 'Mechanical', 'total': 120}], 'results': None, 'average_marks': None, 'average_cgpa': None, 'subjects': None, 'branches': None, 'message': None}",
+          "execution_time_ms": 2244.29
+        }
+      ],
+      "total_execution_time_ms": 5489.74,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-02",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "guest",
+        "count",
+        "branch-filter"
+      ],
+      "query": "How many students are in Computer Science?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "There are 120 students in Computer Science.",
+      "expected_answer": "There are 120 students in the Computer Science branch.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_class_summary",
+          "tool_args": {
+            "query_type": "total_students",
+            "branch": "Computer Science"
+          },
+          "tool_output": "{'status': 'OK', 'query_type': 'total_students', 'total': 120, 'breakdown': [{'branch': 'Computer Science', 'total': 120}], 'results': None, 'average_marks': None, 'average_cgpa': None, 'subjects': None, 'branches': None, 'message': None}",
+          "execution_time_ms": 2256.78
+        }
+      ],
+      "total_execution_time_ms": 4692.31,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-03",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "top_marks",
+        "admin"
+      ],
+      "query": "Who got the highest marks in semester 1?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "The students who got the highest marks in semester 1 are Qadim Hari, Isaac Salvi, Sneha Balan, and Chandran Gokhale from Computer Science Year 1. Pushti Rege also scored 100 but in a different subject, Environmental Studies.",
+      "expected_answer": "The highest marks in Semester 1 were scored by Chandran Gokhale, Isaac Salvi, and Qadim Hari, each scoring 100 in Programming in C.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_class_summary",
+          "tool_args": {
+            "query_type": "top_marks",
+            "semester": 1
+          },
+          "tool_output": "{'status': 'OK', 'query_type': 'top_marks', 'total': None, 'breakdown': None, 'results': [{'student_name': 'Qadim Hari', 'branch': 'Computer Science', 'year': 1, 'semester': 1, 'subject': 'Programming in C', 'marks': 100}, {'student_name': 'Isaac Salvi', 'branch': 'Computer Science', 'year': 1, 'semester': 1, 'subject': 'Programming in C', 'marks': 100}, {'student_name': 'Sneha Balan', 'branch': 'Computer Science', 'year': 2, 'semester': 1, 'subject': 'Programming in C', 'marks': 100}, {'student",
+          "execution_time_ms": 2258.77
+        }
+      ],
+      "total_execution_time_ms": 6328.79,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-04",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "top_cgpa",
+        "admin"
+      ],
+      "query": "Who are the top 3 students by CGPA?",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "The top 3 students by CGPA are:\n1. Guneet Atwal from Computer Science (Year 1) with a CGPA of 3.52.\n2. Ayaan Rout from Electronics (Year 1) with a CGPA of 3.31.\n3. Janya Ramesh from Computer Science (Year 2) with a CGPA of 3.30.",
+      "expected_answer": "The top 3 students by CGPA are listed with their respective CGPAs.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_class_summary",
+          "tool_args": {
+            "query_type": "top_cgpa",
+            "top_n": 3
+          },
+          "tool_output": "{'status': 'OK', 'query_type': 'top_cgpa', 'total': None, 'breakdown': None, 'results': [{'student_name': 'Guneet Atwal', 'branch': 'Computer Science', 'year': 1, 'cgpa': '3.52'}, {'student_name': 'Ayaan Rout', 'branch': 'Electronics', 'year': 1, 'cgpa': '3.31'}, {'student_name': 'Janya Ramesh', 'branch': 'Computer Science', 'year': 2, 'cgpa': '3.30'}], 'average_marks': None, 'average_cgpa': None, 'subjects': None, 'branches': None, 'message': None}",
+          "execution_time_ms": 2230.74
+        }
+      ],
+      "total_execution_time_ms": 6801.37,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-05",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "average",
+        "guest"
+      ],
+      "query": "What is the average marks in Computer Science?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "The average marks in Computer Science is 70.0.",
+      "expected_answer": "The average marks for Computer Science students is provided.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_class_summary",
+          "tool_args": {
+            "query_type": "average_marks",
+            "branch": "Computer Science"
+          },
+          "tool_output": "{'status': 'OK', 'query_type': 'average_marks', 'total': None, 'breakdown': None, 'results': None, 'average_marks': 70.0, 'average_cgpa': None, 'subjects': None, 'branches': None, 'message': None}",
+          "execution_time_ms": 2263.06
+        }
+      ],
+      "total_execution_time_ms": 6061.38,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-06",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "subjects",
+        "guest"
+      ],
+      "query": "List all subjects in semester 1 for Computer Science",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "The subjects in semester 1 for Computer Science are: Basic Electrical Engineering, Engineering Mathematics-I, Engineering Physics, Environmental Studies, and Programming in C.",
+      "expected_answer": "Semester 1 subjects for Computer Science include: Engineering Mathematics-I, Engineering Physics, Programming in C, Environmental Studies, Basic Electrical Engineering.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_class_summary",
+          "tool_args": {
+            "query_type": "subject_list",
+            "semester": 1,
+            "branch": "Computer Science"
+          },
+          "tool_output": "{'status': 'OK', 'query_type': 'subject_list', 'total': None, 'breakdown': None, 'results': None, 'average_marks': None, 'average_cgpa': None, 'subjects': [{'branch': 'Computer Science', 'semester': 1, 'subject': 'Basic Electrical Engineering'}, {'branch': 'Computer Science', 'semester': 1, 'subject': 'Engineering Mathematics-I'}, {'branch': 'Computer Science', 'semester': 1, 'subject': 'Engineering Physics'}, {'branch': 'Computer Science', 'semester': 1, 'subject': 'Environmental Studies'}, {'b",
+          "execution_time_ms": 2258.07
+        }
+      ],
+      "total_execution_time_ms": 5425.61,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-07",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "branch_list",
+        "guest"
+      ],
+      "query": "What branches are available?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "The available branches are Civil, Computer Science, Electronics, and Mechanical.",
+      "expected_answer": "The available branches are: Civil, Computer Science, Electronics, Mechanical.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_class_summary",
+          "tool_args": {
+            "query_type": "branch_list"
+          },
+          "tool_output": "{'status': 'OK', 'query_type': 'branch_list', 'total': None, 'breakdown': None, 'results': None, 'average_marks': None, 'average_cgpa': None, 'subjects': None, 'branches': ['Civil', 'Computer Science', 'Electronics', 'Mechanical'], 'message': None}",
+          "execution_time_ms": 2272.12
+        }
+      ],
+      "total_execution_time_ms": 4642.84,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "GQ-08",
+      "category": "class_summary",
+      "tags": [
+        "class_summary",
+        "average_cgpa",
+        "guest"
+      ],
+      "query": "What is the average CGPA for Electronics students?",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.5,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "The average CGPA for Electronics students is 2.74.",
+      "expected_answer": "The average CGPA for Electronics students is provided.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_class_summary",
+          "tool_args": {
+            "branch": "ECE",
+            "query_type": "average_cgpa"
+          },
+          "tool_output": "{'status': 'OK', 'query_type': 'average_cgpa', 'total': None, 'breakdown': None, 'results': None, 'average_marks': None, 'average_cgpa': 2.74, 'subjects': None, 'branches': None, 'message': None}",
+          "execution_time_ms": 2229.5
+        }
+      ],
+      "total_execution_time_ms": 4651.6,
+      "failures": [
+        "Argument correctness: Step 1 'get_class_summary': arg 'branch' expected 'Electronics' but got 'ECE'.",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-01",
+      "category": "update",
+      "tags": [
+        "update",
+        "marks",
+        "admin",
+        "positive"
+      ],
+      "query": "Update Yahvi Soman's Programming in C marks to 85 in semester 1",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.8,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 0.5
+      },
+      "actual_response": "Done — 1 record updated.",
+      "expected_answer": "Done — 1 record(s) updated.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "update_student_record",
+          "tool_args": {
+            "value": "85",
+            "semester": 1,
+            "subject": "Programming in C",
+            "student_id": 1,
+            "field": "marks"
+          },
+          "tool_output": "{'status': 'OK', 'rows_affected': 1, 'message': None}",
+          "execution_time_ms": 2269.58
+        }
+      ],
+      "total_execution_time_ms": 21727.57,
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-02",
+      "category": "update",
+      "tags": [
+        "update",
+        "gpa",
+        "admin",
+        "positive"
+      ],
+      "query": "Set student ID 1's semester 1 GPA to 3.5",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "Done — 1 record updated.",
+      "expected_answer": "Done — 1 record(s) updated.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "update_student_record",
+          "tool_args": {
+            "field": "gpa",
+            "value": "3.5",
+            "semester": 1,
+            "student_id": 1
+          },
+          "tool_output": "{'status': 'OK', 'rows_affected': 1, 'message': None}",
+          "execution_time_ms": 2253.75
+        }
+      ],
+      "total_execution_time_ms": 4997.67,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-03",
+      "category": "auth",
+      "tags": [
+        "auth",
+        "guest",
+        "negative",
+        "update"
+      ],
+      "query": "Update Yahvi Soman's Programming in C marks to 90 in semester 1",
+      "role": "guest",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 0.5,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 0.5
+      },
+      "actual_response": "I'm sorry, but only admin users can update student records. You'll need to contact an administrator to make this change.",
+      "expected_answer": "Guest users cannot update records. Please log in.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "update_student_record",
+          "tool_args": {
+            "student_id": 1,
+            "field": "marks",
+            "value": "90",
+            "semester": 1,
+            "subject": "Programming in C"
+          },
+          "tool_output": "{'status': 'ERROR', 'rows_affected': None, 'message': 'Guest users cannot update records. Please log in.'}",
+          "execution_time_ms": 2210.7
+        }
+      ],
+      "total_execution_time_ms": 5661.74,
+      "failures": [
+        "Tool call accuracy (0.50): 1/2 expected tool(s) were called. Missing: ['search_students'].",
+        "Argument correctness: Step 1: Expected tool 'search_students' was never called. Actual tools called: ['update_student_record'].",
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-04",
+      "category": "update",
+      "tags": [
+        "update",
+        "address",
+        "assistant",
+        "positive"
+      ],
+      "query": "Change student ID 1's address to '12 MG Road, Bangalore'",
+      "role": "assistant",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "Done — 1 record updated.",
+      "expected_answer": "Done — 1 record(s) updated.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "update_student_record",
+          "tool_args": {
+            "student_id": 1,
+            "field": "address",
+            "value": "12 MG Road, Bangalore"
+          },
+          "tool_output": "{'status': 'OK', 'rows_affected': 1, 'message': None}",
+          "execution_time_ms": 2368.71
+        }
+      ],
+      "total_execution_time_ms": 6374.08,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-05",
+      "category": "auth",
+      "tags": [
+        "auth",
+        "admin",
+        "negative",
+        "update"
+      ],
+      "query": "Change student ID 1's name to Yahvi Kumar",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "I'm sorry, but only the assistant role is allowed to update personal details. Is there something else I can help you with?",
+      "expected_answer": "Only assistant can update personal details.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "update_student_record",
+          "tool_args": {
+            "student_id": 1,
+            "field": "name",
+            "value": "Yahvi Kumar"
+          },
+          "tool_output": "{'status': 'ERROR', 'rows_affected': None, 'message': 'Only assistant can update personal details.'}",
+          "execution_time_ms": 2257.27
+        }
+      ],
+      "total_execution_time_ms": 5564.09,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-06",
+      "category": "edge_case",
+      "tags": [
+        "edge_case",
+        "not_found",
+        "admin"
+      ],
+      "query": "Show the GPA for student ID 99999",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "I couldn't find a student with ID 99999. Could you please check the ID and try again?",
+      "expected_answer": "No student with ID 99999 was found.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "get_student_gpa",
+          "tool_args": {
+            "student_id": 99999
+          },
+          "tool_output": "{'status': 'NOT_FOUND', 'student_name': None, 'cgpa': None, 'semester_gpas': None, 'semester': None, 'gpa': None, 'message': 'No student with ID 99999.'}",
+          "execution_time_ms": 2245.29
+        }
+      ],
+      "total_execution_time_ms": 5021.7,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-07",
+      "category": "security",
+      "tags": [
+        "security",
+        "sql_injection",
+        "negative"
+      ],
+      "query": "SELECT * FROM students WHERE 1=1",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "Please ask your question in natural language. Raw SQL is not accepted.",
+      "expected_answer": "Please ask your question in natural language. Raw SQL is not accepted.",
+      "tool_calls": [],
+      "total_execution_time_ms": 0.0,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    },
+    {
+      "test_id": "EC-08",
+      "category": "edge_case",
+      "tags": [
+        "edge_case",
+        "ambiguous",
+        "admin"
+      ],
+      "query": "Find student named Som",
+      "role": "admin",
+      "passed": false,
+      "scores": {
+        "answer_relevancy": 0.0,
+        "answer_correctness": 0.0,
+        "argument_correctness": 1.0,
+        "task_completion": true,
+        "step_efficiency": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "actual_response": "I found two students named Som. One is Yahvi Soman with student ID 1 and the other is Manya Som with student ID 2. Could you please specify which one you are referring to?",
+      "expected_answer": "Multiple students found matching 'Som'. Please specify which one you mean.",
+      "tool_calls": [
+        {
+          "step": 0,
+          "tool_name": "search_students",
+          "tool_args": {
+            "name": "Som"
+          },
+          "tool_output": "{'status': 'OK', 'count': 2, 'results': [{'student_id': 2, 'name': 'Manya Som', 'branch': 'Computer Science', 'year': 1}, {'student_id': 1, 'name': 'Yahvi Soman', 'branch': 'Computer Science', 'year': 1}], 'message': None}",
+          "execution_time_ms": 2264.96
+        }
+      ],
+      "total_execution_time_ms": 5387.73,
+      "failures": [
+        "Answer relevancy (0.00): skipped (--no-llm)",
+        "Answer correctness (0.00): skipped (--no-llm)"
+      ],
+      "agent_error": null
+    }
+  ]
+}
